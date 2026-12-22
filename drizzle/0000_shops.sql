@@ -1,0 +1,1 @@
+CREATE TABLE shops (id TEXT PRIMARY KEY, snapshot TEXT NOT NULL, revision INTEGER NOT NULL, expires INTEGER NOT NULL);

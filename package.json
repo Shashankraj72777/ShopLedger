@@ -1,0 +1,8 @@
+{
+  "name": "shopledger-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopLedger demo with synthetic inventory, billing, Khata and GST invoicing",
+  "engines": {"node": ">=22.13"},
+  "scripts": {"start":"node server.mjs", "test":"node --test", "build":"node scripts/build.mjs"}
+}

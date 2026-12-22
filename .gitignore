@@ -1,0 +1,13 @@
+node_modules/
+data/
+dist/
+.env*
+.dev.vars*
+.openai/
+.wrangler/
+*.sqlite*
+*.db
+*.pem
+*.key
+*.log
+.DS_Store
